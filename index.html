@@ -117,17 +117,24 @@
                     <h3>Carte Multimètre</h3>
                     <div class="project-evidence">
                         <h4>Projet preuve</h4>
-                        <p class="text-placeholder">[Présenter le contexte du projet (personnel, professionnel ou
-                            scolaire), votre rôle, les étapes de réalisation et expliquer en quoi ce projet démontre la
-                            compétence « Concevoir ».]</p>
+                        <p class="text-placeholder">À partir d'un cahier des charges partiel, nous avons analysé le
+                            besoin et les contraintes (dimensions, connecteurs, normes environnementales), puis établi
+                            un diagramme FAST reliant chaque fonction à une solution. Ce travail a servi à concevoir un
+                            prototype et son dossier de fabrication. Il démontre ma capacité à proposer des solutions
+                            techniques à partir d'une analyse fonctionnelle.</p>
                     </div>
                 </div>
-                <figure class="project-image image-placeholder" role="img"
-                    aria-label="Emplacement pour une image du projet Carte Multimètre">
-                    <span class="placeholder-icon" aria-hidden="true">＋</span>
-                    <span>Ajouter une image du projet</span>
-                    <small>Illustration du projet</small>
-                </figure>
+                <div class="project-image-gallery" role="group"
+                    aria-label="Images de preuve du projet Carte Multimètre">
+                    <figure class="project-image image-placeholder">
+                        <img src="Images/contrainte_fast_multimetre.png" alt="Fast carte multimètre avec contraintes">
+                        <figcaption>Fast carte multimètre</figcaption>
+                    </figure>
+                    <figure class="project-image image-placeholder">
+                        <img src="Images/carte_multimetre.png" alt="Carte multimètre">
+                        <figcaption>Carte multimètre</figcaption>
+                    </figure>
+                </div>
                 <div class="project-copy" style="margin-top: 20px;">
                     <h3>Capteur température embarqué</h3>
                     <div class="project-evidence">
@@ -145,7 +152,7 @@
                             C (avec STM32CubeIDE et l'API HAL).</p>
                     </div>
                 </div>
-                <div class="project-image image-placeholder project-proof-images" role="group"
+                <div class="project-image-gallery image-placeholder" role="group"
                     aria-label="Images de preuve du projet Capteur température embarqué">
                     <figure>
                         <img src="Images/Logigramme_detection_p1_p0.png"
@@ -226,19 +233,42 @@
 
             <article class="project-card" id="capteurs">
                 <div class="project-copy">
-                    <h3>Capteurs température et luminosité</h3>
+                    <h3>Carte multimètre et Capteurs température et luminosité</h3>
                     <div class="project-evidence">
                         <h4>Projet preuve</h4>
-                        <p class="text-placeholder">[Présenter le contexte du projet (personnel, professionnel ou
-                            scolaire), votre rôle, les étapes de réalisation et expliquer en quoi ce projet démontre la
-                            compétence « Vérifier ».]</p>
+                        <p class="text-placeholder">Pour valider nos cartes, nous avons suivi une démarche progressive :
+                            des tests structurels (contrôle visuel, continuité, valeur des résistances), puis des tests
+                            fonctionnels sous tension. Les résultats ont été consignés dans des rapports de tests.</p>
+
+                        <h4>Carte multimètre : test de l'ohmmètre</h4>
+                        <p class="text-placeholder">Nous avons mesuré des résistances connues de 100 Ω à 1 MΩ afin de
+                            comparer les valeurs calculées aux valeurs réelles. L'erreur reste inférieure à 4 % jusqu'à
+                            100 kΩ, mais atteint 18,5 % à 1 MΩ, ce qui met en évidence une limite de précision. Les
+                            tests de continuité avaient aussi révélé une broche non reliée à la masse, à corriger par un
+                            fil.</p>
+                        <h4>Capteur de température : test de la tension de sortie</h4>
+                        <p class="text-placeholder">Sur plaque d'essai, nous avons simulé la tension de réglage avec un
+                            générateur et observé la sortie à l'oscilloscope. En l'ajustant à 1,19 V, nous avons obtenu
+                            2,48 V en sortie, soit environ 25 °C. Les tests de continuité avaient permis de détecter une
+                            liaison coupée vers le connecteur, réparée par un fil.</p>
+                        <h4>Capteur de luminosité : test sous différents éclairements</h4>
+                        <p class="text-placeholder">Après un essai sur plaque, nous avons mesuré la sortie de la carte
+                            soudée : 802 mV à 790 lux, 1,54 V à 1 548 lux et 3,04 V à 3 000 lux. La tension augmente
+                            bien avec la luminosité. Nous avons aussi détecté une résistance reliée à l'alimentation au
+                            lieu de la masse, puis corrigé le câblage.</p>
                     </div>
                 </div>
-                <figure class="project-image image-placeholder">
-                    <span class="placeholder-icon" aria-hidden="true">＋</span>
-                    <span>Ajouter une image du projet</span>
-                    <figcaption>Capteur de luminosité</figcaption>
-                </figure>
+                <div class="project-image-gallery" role="group"
+                    aria-label="Images de preuve du projet Carte multimètre et Capteurs température et luminosité">
+                    <figure class="project-image image-placeholder">
+                        <img src="Images/test_continuité_capteur_temp.png" alt="Test continuité carte température">
+                        <figcaption>Test continuité capteur de température</figcaption>
+                    </figure>
+                    <figure class="project-image image-placeholder">
+                        <img src="Images/courbe_diode.png" alt="Capteur luminosité test éclairage">
+                        <figcaption>Capteur luminosité test éclairage</figcaption>
+                    </figure>
+                </div>
                 <div class="assessment-block">
                     <p class="assessment-description">Cette auto-évaluation présente mon niveau pour la compétence
                         Vérifier.</p>
@@ -308,12 +338,20 @@
 
             <article class="project-card" id="projet-maintenance">
                 <div class="project-copy">
-                    <h3>[Titre du projet]</h3>
+                    <h3>Magasin Vertical</h3>
                     <div class="project-evidence">
                         <h4>Projet preuve</h4>
-                        <p class="text-placeholder">[Présenter le contexte du projet (personnel, professionnel ou
-                            scolaire), votre rôle, les étapes de réalisation et expliquer en quoi ce projet démontre la
-                            compétence « Maintenir ».]</p>
+                        <p class="text-placeholder">L'automate et l'interface opérateur du magasin vertical étaient
+                            obsolètes. Nous les avons remplacés par un automate WAGO PFC200 et un écran tactile. (La
+                            mise en place du materiel n'a pas été faite par les étudiants)</p>
+                        <p class="text-placeholder">Au tout début du projet, nous avons créé une visualisation générale
+                            permettant d'utiliser et de tester chaque fonctionnalité indépendamment : mise en service,
+                            ouverture et fermeture de la porte, déblocage du frein et commande du variateur de vitesse.
+                            Des voyants affichent en même temps l'état des capteurs et des sécurités.</p>
+                        <p class="text-placeholder">Cette interface nous permettait de contrôler le système élément par
+                            élément et de vérifier que chaque commande produisait la réaction attendue. En cas
+                            d'anomalie, elle aide à localiser la partie concernée : capteur, sortie de l'automate,
+                            câblage ou programme.</p>
                     </div>
                 </div>
                 <figure class="project-image image-placeholder" role="img"
