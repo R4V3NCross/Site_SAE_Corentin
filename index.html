@@ -13,6 +13,8 @@
     <header class="site-header">
         <a class="brand" href="#accueil">Portfolio SAE</a>
         <nav class="navigation" aria-label="Navigation principale">
+            <a href="#profil">Profil</a>
+            <a href="#projets">Projets</a>
             <a href="#accueil">Accueil</a>
             <a href="#concevoir">Concevoir</a>
             <a href="#verifier">Vérifier</a>
@@ -28,7 +30,7 @@
                 <h1 class="titre">Bienvenue sur ma page Web</h1>
                 <p class="completed">Ceci est un site web regroupant toutes mes compétences acquises au cours de la SAE
                 </p>
-                <a class="button-link" href="#concevoir">Découvrir les projets <span aria-hidden="true">↓</span></a>
+                <a class="button-link" href="#projets">Découvrir les projets <span aria-hidden="true">↓</span></a>
             </div>
             <div class="hero-image image-placeholder" role="img"
                 aria-label="Emplacement pour une image de présentation">
@@ -38,13 +40,41 @@
             </div>
         </section>
 
-        <section class="intro section-shell" aria-labelledby="intro-title">
+        <section class="intro section-shell" id="profil" aria-labelledby="intro-title">
             <div>
                 <p class="eyebrow">À propos</p>
-                <h2 id="intro-title">Mon parcours et mes compétences</h2>
+                <h2 id="intro-title">Mon profil</h2>
             </div>
-            <p class="text-placeholder">[Présenter brièvement votre parcours, vos compétences principales et ce que vous
-                avez appris pendant la SAE.]</p>
+            <p class="text-placeholder">[Parlez de vous, de votre parcours, de vos centres d’intérêt et de ce qui vous
+                motive.]</p>
+        </section>
+
+        <section class="section-shell projects-section" id="projets" aria-labelledby="projects-title">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">Mes réalisations</p>
+                    <h2 class="component-title" id="projects-title">Mes projets</h2>
+                </div>
+                <p class="section-note">Découvrez les projets réalisés pendant la SAE</p>
+            </div>
+            <div class="project-index-grid">
+                <button class="project-index-card" type="button" data-project-target="carte-multimetre">
+                    <h3>Carte Multimètre</h3>
+                    <span>Concevoir</span>
+                </button>
+                <button class="project-index-card" type="button" data-project-target="capteurs">
+                    <h3>Capteurs température et luminosité</h3>
+                    <span>Vérifier</span>
+                </button>
+                <button class="project-index-card" type="button" data-project-target="projet-maintenance">
+                    <h3>Projet de maintenance</h3>
+                    <span>Maintenir</span>
+                </button>
+                <button class="project-index-card" type="button" data-project-target="magasin-vertical">
+                    <h3>Magasin Vertical</h3>
+                    <span>Intégrer</span>
+                </button>
+            </div>
         </section>
 
         <section class="section-shell component-section" id="concevoir">
@@ -141,7 +171,7 @@
                     qu’elle mobilise et ce que vous avez appris.]</p>
             </div>
 
-            <article class="project-card">
+            <article class="project-card" id="projet-maintenance">
                 <div class="project-media-grid">
                     <figure class="assessment-image">
                         <img src="Images/Auto_eval_maintenir_lv1.png"
@@ -221,6 +251,45 @@
         <span>Portfolio SAE · Corentin</span>
         <a href="#accueil">Retour en haut ↑</a>
     </footer>
+    <dialog class="project-dialog" id="project-dialog" aria-labelledby="project-dialog-title">
+        <div class="project-dialog-header">
+            <h2 id="project-dialog-title">Détails du projet</h2>
+            <form method="dialog">
+                <button class="project-dialog-close" type="submit">Fermer</button>
+            </form>
+        </div>
+        <div class="project-dialog-content" id="project-dialog-content">
+            <div class="project-dialog-text" aria-label="Zone de texte du projet">Zone de texte</div>
+            <div class="project-dialog-image image-placeholder" role="img"
+                aria-label="Zone d’image du projet">
+                <span class="placeholder-icon" aria-hidden="true">＋</span>
+                <span>Zone d’image</span>
+            </div>
+        </div>
+    </dialog>
+    <script>
+        const projectDialog = document.getElementById("project-dialog");
+        const projectDialogTitle = document.getElementById("project-dialog-title");
+
+        document.querySelectorAll("[data-project-target]").forEach((button) => {
+            button.addEventListener("click", () => {
+                const project = document.getElementById(button.dataset.projectTarget);
+                if (!project) {
+                    console.error(`Projet introuvable : ${button.dataset.projectTarget}`);
+                    return;
+                }
+
+                projectDialogTitle.textContent = button.querySelector("h3").textContent;
+                projectDialog.showModal();
+            });
+        });
+
+        projectDialog.addEventListener("click", (event) => {
+            if (event.target === projectDialog) {
+                projectDialog.close();
+            }
+        });
+    </script>
 </body>
 
 </html>
