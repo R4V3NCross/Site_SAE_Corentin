@@ -188,6 +188,14 @@ main {
     gap: 36px;
 }
 
+.profile-details {
+    display: contents;
+}
+
+.profile-details .text-placeholder:last-child {
+    grid-column: 1 / -1;
+}
+
 .intro h2,
 .contact h2 {
     margin: 0;
