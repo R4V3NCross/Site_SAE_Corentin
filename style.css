@@ -161,7 +161,10 @@ main {
 }
 
 .hero-image {
-    min-height: 345px;
+    width: 100%;
+    max-width: 360px;
+    min-height: 200px;
+    justify-self: end;
 }
 
 .image-placeholder small {
@@ -571,7 +574,8 @@ main {
     }
 
     .hero-image {
-        min-height: 260px;
+        min-height: 180px;
+        justify-self: center;
     }
 
     .intro,
