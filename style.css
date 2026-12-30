@@ -23,7 +23,7 @@ body {
     padding: 0 6vw;
     background:
         linear-gradient(rgba(18, 18, 16, 0.88), rgba(18, 18, 16, 0.96)),
-        url("../Images/fond-automatisme.jpg") center / cover fixed,
+        url("Images/fond_ecran.jpeg") center / cover fixed,
         var(--background);
     color: var(--text);
     font-family: Arial, "Times New Roman", sans-serif;
