@@ -68,7 +68,8 @@
                     <h3>Carte Multimètre</h3>
                     <span>Concevoir</span>
                 </button>
-                <button class="project-index-card" type="button" data-project-target="capteurs">
+                <button class="project-index-card" type="button" data-project-target="capteurs"
+                    data-project-report="fichiers/Rapport_fab_lum.pdf">
                     <h3>Capteurs température et luminosité</h3>
                     <span>Vérifier</span>
                 </button>
@@ -146,11 +147,10 @@
                             alt="Auto-évaluation de la compétence Vérifier, niveau 2">
                         <figcaption>Auto-évaluation · Vérifier</figcaption>
                     </figure>
-                    <figure class="project-image image-placeholder" role="img"
-                        aria-label="Emplacement pour une image du projet Capteurs température et luminosité">
-                        <span class="placeholder-icon" aria-hidden="true">＋</span>
-                        <span>Ajouter une image du projet</span>
-                        <small>Illustration du projet</small>
+                    <figure class="project-image image-placeholder">
+                        <img src="Images/capteur_luminosite_visu.png"
+                            alt="Carte du capteur de luminosité">
+                        <figcaption>Capteur de luminosité</figcaption>
                     </figure>
                 </div>
                 <div class="project-copy">
@@ -272,14 +272,26 @@
         <div class="project-dialog-content" id="project-dialog-content">
             <div class="project-dialog-text" aria-label="Zone de texte du projet">Zone de texte</div>
             <div class="project-dialog-image image-placeholder" role="img" aria-label="Zone d’image du projet">
-                <span class="placeholder-icon" aria-hidden="true">＋</span>
-                <span>Zone d’image</span>
+                <img id="project-dialog-image-preview" alt="" hidden>
+                <figcaption id="project-dialog-image-caption" hidden></figcaption>
+                <div id="project-dialog-image-placeholder">
+                    <span class="placeholder-icon" aria-hidden="true">＋</span>
+                    <span>Zone d’image</span>
+                </div>
             </div>
+            <a class="project-dialog-report" id="project-dialog-report" target="_blank" rel="noopener" hidden>
+                Consulter le rapport de fabrication du capteur de luminosité (PDF)
+            </a>
         </div>
     </dialog>
     <script>
         const projectDialog = document.getElementById("project-dialog");
         const projectDialogTitle = document.getElementById("project-dialog-title");
+        const projectDialogReport = document.getElementById("project-dialog-report");
+        const projectDialogImage = document.getElementById("project-dialog-image-preview");
+        const projectDialogImageCaption = document.getElementById("project-dialog-image-caption");
+        const projectDialogImagePlaceholder = document.getElementById("project-dialog-image-placeholder");
+        const projectDialogImageFrame = projectDialogImage.parentElement;
 
         document.querySelectorAll("[data-project-target]").forEach((button) => {
             button.addEventListener("click", () => {
@@ -290,6 +302,25 @@
                 }
 
                 projectDialogTitle.textContent = button.querySelector("h3").textContent;
+                projectDialogReport.hidden = !button.dataset.projectReport;
+                if (button.dataset.projectReport) {
+                    projectDialogReport.href = button.dataset.projectReport;
+                } else {
+                    projectDialogReport.removeAttribute("href");
+                }
+                const projectImage = project.querySelector(".project-image img");
+                projectDialogImage.hidden = !projectImage;
+                projectDialogImageCaption.hidden = !projectImage;
+                projectDialogImagePlaceholder.hidden = Boolean(projectImage);
+                projectDialogImageFrame.setAttribute(
+                    "aria-label",
+                    projectImage ? projectImage.alt : "Zone d’image du projet"
+                );
+                if (projectImage) {
+                    projectDialogImage.src = projectImage.getAttribute("src");
+                    projectDialogImageCaption.textContent =
+                        project.querySelector(".project-image figcaption")?.textContent ?? projectImage.alt;
+                }
                 projectDialog.showModal();
             });
         });
