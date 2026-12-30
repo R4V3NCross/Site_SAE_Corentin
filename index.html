@@ -293,8 +293,7 @@
                 <p>Le projet consistait à concevoir une carte interface-multimètre
                     s'intégrant dans une station de mesure pédagogique (composée d'une carte microcontrôleur et d'une
                     IHM PC) afin de permettre aux étudiants de réaliser des mesures électriques et de caractériser des
-                    circuits tests
-                    .</p>
+                    circuits tests.</p>
                 <p>L'objectif était de proposer un étage d'adaptation compact permettant notamment
                 <ul>
                     <li>L'alimentation en 3,3 V de circuits tests</li>
@@ -349,8 +348,7 @@
             <div class="project-dialog-text" aria-label="Zone de texte du projet Capteur de température">
                 <h3>Conception et réalisation du capteur de température</h3>
                 <p>Le module consistait à concevoir et valider un capteur de température ambiante (0 à 30 °C) relié en 9
-                    broches à une carte STM32 Nucleo L432KC pour transmettre la mesure au format JSON vers l'IHM PC
-                    .</p>
+                    broches à une carte STM32 Nucleo L432KC pour transmettre la mesure au format JSON vers l'IHM PC.</p>
                 <p>Les contraintes techniques étaient les suivantes :</p>
                 <ul>
                     <li>Plage de mesure : 0 à 30°C</li>
@@ -381,8 +379,16 @@
                 </figure>
             </div>
             <div class="project-dialog-text project-dialog-text-additional">
-                <h3>Informations complémentaires</h3>
-                <p>Ajoutez ici un paragraphe pour compléter la présentation du projet.</p>
+                <h3>Explication du projet</h3>
+                <p>Nous avons fabriqué un petit thermomètre électronique, conçu pour mesurer la température d'une pièce,
+                    entre 0 et 30 °C.
+
+                    Son élément sensible est une diode, un composant très courant dont le comportement électrique change
+                    avec la température. La carte transforme ce faible changement en une tension facile à lire : par
+                    exemple, 2,5 V correspondent à 25 °C.
+
+                    Une seconde carte, équipée d'un petit ordinateur (un microcontrôleur), lit cette tension et envoie
+                    la température au PC, où elle s'affiche à l'écran.</p>
             </div>
             <div class="project-dialog-extra-image image-placeholder" role="img"
                 aria-label="Zone pour ajouter une image complémentaire du capteur de température">
@@ -406,8 +412,7 @@
                 <h3>Conception et réalisation du capteur de luminosité</h3>
                 <p>Le module consistait à concevoir et valider un capteur de luminosité ambiante basé sur une photodiode
                     BPX65, relié à la carte STM32 Nucleo L432KC pour envoyer l'éclairement en lux au format JSON vers
-                    l'IHM PC
-                    .</p>
+                    l'IHM PC.</p>
                 <p>Les contraintes techniques étaient les suivantes :</p>
                 <ul>
                     <li>Plage de mesure : 0 à 4000 lux</li>
@@ -439,8 +444,20 @@
                 </figure>
                 <figure>
                     <img src="Images/courbe_diode.png" alt="Courbe caracteristique de la diode">
-                    <figcaption>Courbe caracteristique de la diode</figcaption>
+                    <figcaption>Tension de sortie du capteur en fonction de la luminosité (lux)</figcaption>
                 </figure>
+            </div>
+            <div class="project-dialog-text project-dialog-text-additional">
+                <h3>Explications du projet</h3>
+                <p>Nous avons fabriqué un petit capteur qui mesure la quantité de lumière dans une pièce. Cette quantité
+                    s'exprime en lux, et notre capteur devait couvrir de 0 à 4 000 lux.
+
+                    Son « œil » est une photodiode, un composant qui produit un faible courant électrique quand il
+                    reçoit de la lumière. La carte transforme ce courant en une tension : plus il y a de lumière, plus
+                    la tension monte.
+
+                    Une carte équipée d'un microcontrôleur, un petit ordinateur, lit cette tension, la convertit en lux
+                    et envoie le résultat au PC pour l'afficher.</p>
             </div>
             <div class="project-dialog-extra-image image-placeholder" role="img"
                 aria-label="Zone pour ajouter une image complémentaire du capteur de luminosité">
@@ -449,10 +466,7 @@
                     <figcaption>Schéma complet capteur luminosité</figcaption>
                 </figure>
             </div>
-            <div class="project-dialog-text project-dialog-text-additional">
-                <h3>Informations complémentaires</h3>
-                <p>Ajoutez ici un paragraphe pour compléter la présentation du projet.</p>
-            </div>
+
         </div>
     </dialog>
     <dialog class="project-dialog" id="dialog-capteur-embarque" aria-labelledby="dialog-capteur-embarque-title">
@@ -463,19 +477,41 @@
             </form>
         </div>
         <div class="project-dialog-content">
-            <div class="project-dialog-text"
-                aria-label="Zone de texte du projet Capteur température embarqué">
-                <h3>Présentation du projet</h3>
-                <p>Ajoutez ici une présentation du capteur température embarqué.</p>
+            <div class="project-dialog-text" aria-label="Zone de texte du projet Capteur température embarqué">
+                <h3>Conception et réalisation du thermomètre embarqué</h3>
+                <p>Le module consistait à concevoir et valider un système de mesure de température basé sur un capteur
+                    TMP36 GZ et une carte STM32 Nucleo F446RE, avec affichage sur deux afficheurs sept segments et
+                    transmission au PC par liaison série (UART).</p>
+                <p>Les contraintes techniques étaient les suivantes :</p>
+                <ul>
+                    <li>Capteur : TMP36 GZ (sortie analogique de 10 mV/°C)</li>
+                    <li>Acquisition : une mesure toutes les 800 ms, cadencée par un timer</li>
+                    <li>Affichage : partie entière de la température sur deux afficheurs sept segments</li>
+                    <li>Unités : °C au démarrage, bascule en °F avec le bouton utilisateur</li>
+                    <li>Démarrage : affichage des initiales du binôme pendant 2 secondes</li>
+                    <li>Communication : liaison série UART vers le PC</li>
+                </ul>
+                <p>Le travail comprenait la configuration du convertisseur analogique-numérique, du timer et de la
+                    liaison série, la programmation en C avec [STM32CubeIDE et l'API HAL / PlatformIO et l'interface
+                    Arduino], puis la vérification de chaque composant et de l'ensemble.</p>
             </div>
             <div class="project-dialog-image image-placeholder" role="img"
                 aria-label="Zone pour ajouter une image du capteur température embarqué">
-                <span class="placeholder-icon" aria-hidden="true">＋</span>
-                <span>Ajouter une image du projet</span>
+                <figure>
+                    <img src="Images/carte_embarquee_visu.png" alt="Carte du capteur température embarqué">
+                    <figcaption>Carte du capteur température embarqué</figcaption>
+                </figure>
+                <figure>
+                    <img src="Images/logigramme_embarquee.png" alt="Logigramme du système embarqué">
+                    <figcaption>Logigramme système embarqué</figcaption>
+                </figure>
             </div>
             <div class="project-dialog-text project-dialog-text-additional">
-                <h3>Informations complémentaires</h3>
-                <p>Ajoutez ici un paragraphe pour compléter la présentation du projet.</p>
+                <h3>Explications du projet</h3>
+                <p>Nous avons réalisé un petit thermomètre électronique. Un capteur mesure la température, puis une
+                    carte programmable l'affiche sur deux chiffres lumineux et l'envoie à un ordinateur. La mesure se
+                    renouvelle un peu plus d'une fois par seconde, et un bouton permet de passer des degrés Celsius aux
+                    degrés Fahrenheit.</p>
             </div>
         </div>
     </dialog>
@@ -528,7 +564,15 @@
             </div>
             <div class="project-dialog-text project-dialog-text-additional">
                 <h3>Informations complémentaires</h3>
-                <p>Ajoutez ici un paragraphe pour compléter la présentation du projet.</p>
+                <p>Un magasin vertical est une armoire de rangement motorisée : 15 petits plateaux, les nacelles,
+                    tournent pour venir un par un devant une porte.</p>
+                <p> Son système de commande était dépassé. Nous l'avons remplacé par un automate plus récent,
+                    l'ordinateur industriel qui pilote la machine, et par un écran tactile. Nous avons aussi renforcé la
+                    sécurité.</p>
+                <p>Au démarrage, la porte se ferme et la nacelle n° 1 vient se placer devant elle. On met ensuite à
+                    jour l'inventaire : pour chaque nacelle, l'opérateur indique le numéro du panier présent et les
+                    emplacements vides sont détectés automatiquement. La machine mémorise ainsi ce que contient chaque
+                    nacelle et l'affiche à l'écran.</p>
             </div>
         </div>
     </dialog>
