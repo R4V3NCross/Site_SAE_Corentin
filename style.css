@@ -511,6 +511,7 @@ main {
 
 .project-image {
     min-height: 300px;
+    margin-top: 20px;
 }
 
 .assessment-image {
