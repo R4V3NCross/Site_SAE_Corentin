@@ -403,6 +403,23 @@ main {
     gap: 16px;
 }
 
+.project-dialog-extra-image {
+    grid-column: 1 / -1;
+    min-height: 180px;
+}
+
+.project-dialog-extra-image figure {
+    width: 100%;
+    margin: 0;
+}
+
+.project-dialog-extra-image img {
+    display: block;
+    width: 100%;
+    max-height: 360px;
+    object-fit: contain;
+}
+
 .project-dialog-image figure {
     width: 100%;
     margin: 0;
@@ -543,6 +560,15 @@ main {
 .contact {
     margin-top: 34px;
     margin-bottom: 56px;
+}
+
+.contact-details {
+    display: grid;
+    gap: 12px;
+}
+
+.contact-details p {
+    margin: 0;
 }
 
 .site-footer {

@@ -69,13 +69,13 @@
                     <span>BUT1</span>
                     <span class="project-index-arrow" aria-hidden="true">→</span>
                 </button>
-                <button class="project-index-card" type="button" data-dialog-target="dialog-capteurs">
-                    <h3>Capteur de luminosité</h3>
+                <button class="project-index-card" type="button" data-dialog-target="dialog-capteur-temperature">
+                    <h3>Capteur de température</h3>
                     <span>BUT1</span>
                     <span class="project-index-arrow" aria-hidden="true">→</span>
                 </button>
-                <button class="project-index-card" type="button" data-dialog-target="dialog-capteurs">
-                    <h3>Capteur de température</h3>
+                <button class="project-index-card" type="button" data-dialog-target="dialog-capteur-luminosite">
+                    <h3>Capteur de luminosité</h3>
                     <span>BUT1</span>
                     <span class="project-index-arrow" aria-hidden="true">→</span>
                 </button>
@@ -264,8 +264,10 @@
                 <p class="eyebrow">Pour terminer</p>
                 <h2>Me contacter</h2>
             </div>
-            <p class="text-placeholder">[Ajouter une adresse e-mail, un lien professionnel ou une courte conclusion.]
-            </p>
+            <div class="contact-details">
+                <p class="text-placeholder">mail: enoncorentin800@gmail.com</p>
+                <p class="text-placeholder">Téléphone: 07 86 15 20 70</p>
+            </div>
         </section>
     </main>
 
@@ -319,27 +321,112 @@
             </div>
         </div>
     </dialog>
-    <dialog class="project-dialog" id="dialog-capteurs" aria-labelledby="dialog-capteurs-title">
+    <dialog class="project-dialog" id="dialog-capteur-temperature" aria-labelledby="dialog-capteur-temperature-title">
         <div class="project-dialog-header">
-            <h2 id="dialog-capteurs-title">Capteurs température et luminosité</h2>
+            <h2 id="dialog-capteur-temperature-title">Capteur de température</h2>
             <form method="dialog">
                 <button class="project-dialog-close" type="submit">Fermer</button>
             </form>
         </div>
         <div class="project-dialog-content">
-            <div class="project-dialog-text" aria-label="Zone de texte du projet Capteurs">
-                <h3>Conception et réalisation des capteurs</h3>
-                <p>Le projet consistait à concevoir et réaliser deux capteurs : un capteur de température et un capteur
-                    de luminosité. Ces capteurs étaient destinés à être intégrés dans un système de monitoring
-                    environnemental.</p>
+            <div class="project-dialog-text" aria-label="Zone de texte du projet Capteur de température">
+                <h3>Conception et réalisation du capteur de température</h3>
+                <p>Le module consistait à concevoir et valider un capteur de température ambiante (0 à 30 °C) relié en 9
+                    broches à une carte STM32 Nucleo L432KC pour transmettre la mesure au format JSON vers l'IHM PC
+                    .</p>
+                <p>Les contraintes techniques étaient les suivantes :</p>
+                <ul>
+                    <li>Plage de mesure : 0 à 30°C</li>
+                    <li>Capteur : jonction PN (diode 1N4148)</li>
+                    <li>Alimentation : mono-tension 0–3,3 V</li>
+                    <li>Sortie : tension proportionnelle à la température (exemple : 25°C → 2,5 V) </li>
+                    <li>Liaison avec la carte microcontrôleur : connecteur 9 broches mâle</li>
+                </ul>
+                <p>Le travail s'est déroulé en plusieurs étapes, incluant l'étude théorique du comportement de la diode,
+                    tous les tests structurels et fonctionnels selon différents niveaux d'éclairage ainsi que la
+                    programmation en C/C++ et l'envoie en JSON sur la carte
+                    micro.</p>
+                <p><u>Documents Annexes :</u></p>
+                <a class="project-dialog-report" href="fichiers/BUT1/Rapport_Tests_temp.pdf" target="_blank"
+                    rel="noopener">
+                    Rapport de tests du capteur de température (PDF)
+                </a>
             </div>
-            <div class="project-dialog-image image-placeholder" role="img" aria-label="Carte du capteur de luminosité">
-                <img src="Images/capteur_luminosite_visu.png" alt="">
-                <figcaption>Capteur de luminosité</figcaption>
+            <div class="project-dialog-image image-placeholder" role="img"
+                aria-label="Zone d’image du projet Capteur de température">
+                <figure>
+                    <img src="Images/capteur_temperature_visu.png" alt="Capteur de température">
+                    <figcaption>Capteur de température</figcaption>
+                </figure>
+                <figure>
+                    <img src="Images/synoptique_lum_temp.png" alt="Carte du capteur de température">
+                    <figcaption>Carte du capteur de température</figcaption>
+                </figure>
             </div>
-            <a class="project-dialog-report" href="fichiers/Rapport_fab_lum.pdf" target="_blank" rel="noopener">
-                Consulter le rapport de fabrication du capteur de luminosité (PDF)
-            </a>
+            <div class="project-dialog-extra-image image-placeholder" role="img"
+                aria-label="Zone pour ajouter une image complémentaire du capteur de température">
+                <figure>
+                    <img src="Images/shcema_temp_complet.png" alt="Schéma complet du capteur de température">
+                    <figcaption>Schéma complet capteur température</figcaption>
+                </figure>
+            </div>
+        </div>
+    </dialog>
+    <dialog class="project-dialog" id="dialog-capteur-luminosite" aria-labelledby="dialog-capteur-luminosite-title">
+        <div class="project-dialog-header">
+            <h2 id="dialog-capteur-luminosite-title">Capteur de luminosité</h2>
+            <form method="dialog">
+                <button class="project-dialog-close" type="submit">Fermer</button>
+            </form>
+        </div>
+        <div class="project-dialog-content">
+            <div class="project-dialog-text" aria-label="Zone de texte du projet Capteur de luminosité">
+                <h3>Conception et réalisation du capteur de luminosité</h3>
+                <p>Le module consistait à concevoir et valider un capteur de luminosité ambiante basé sur une photodiode
+                    BPX65, relié à la carte STM32 Nucleo L432KC pour envoyer l'éclairement en lux au format JSON vers
+                    l'IHM PC
+                    .</p>
+                <p>Les contraintes techniques étaient les suivantes :</p>
+                <ul>
+                    <li>Plage de mesure : 0 à 4000 lux</li>
+                    <li>Capteur : Photodiode BPX65</li>
+                    <li>Alimentation : mono-tension 0–3,3 V</li>
+                    <li>Sortie : tension proportionnelle à la luminosité</li>
+                    <li>Liaison avec la carte microcontrôleur : connecteur 9 broches mâle</li>
+                </ul>
+                <p>Le travail s'est déroulé en plusieurs étapes, incluant l'analyse théorique du courant généré par la
+                    photodiode, tous les tests de validation ainsi que la programmation en C/C++ et l'envoie en JSON
+                    vers l'IHM et sur la carte micro.</p>
+                <p><u>Documents Annexes :</u></p>
+                <a class="project-dialog-report" href="fichiers/BUT1/Rapport_fab_lum.pdf" target="_blank"
+                    rel="noopener">
+                    Rapport de fabrication du capteur de luminosité (PDF)
+                </a>
+                <a class="project-dialog-report" href="fichiers/BUT1/Rapport_Tests_lum.pdf" target="_blank"
+                    rel="noopener">
+                    Rapport de tests du capteur de luminosité (PDF)
+                </a>
+
+
+            </div>
+            <div class="project-dialog-image image-placeholder" role="img"
+                aria-label="Zone d’image du projet Capteur de luminosité">
+                <figure>
+                    <img src="Images/capteur_luminosite_visu.png" alt="Capteur de luminosité">
+                    <figcaption>Capteur de luminosité</figcaption>
+                </figure>
+                <figure>
+                    <img src="Images/courbe_diode.png" alt="Courbe caracteristique de la diode">
+                    <figcaption>Courbe caracteristique de la diode</figcaption>
+                </figure>
+            </div>
+            <div class="project-dialog-extra-image image-placeholder" role="img"
+                aria-label="Zone pour ajouter une image complémentaire du capteur de luminosité">
+                <figure>
+                    <img src="Images/schema_lum_complet.png" alt="Schéma complet du capteur de luminosité">
+                    <figcaption>Schéma complet capteur luminosité</figcaption>
+                </figure>
+            </div>
         </div>
     </dialog>
     <dialog class="project-dialog" id="dialog-magasin-vertical" aria-labelledby="dialog-magasin-vertical-title">
