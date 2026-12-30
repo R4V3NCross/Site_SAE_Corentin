@@ -44,8 +44,15 @@ a {
 }
 
 .site-header {
+    width: 100vw;
+    margin-inline: calc(50% - 50vw);
+    padding-inline: max(6vw, calc((100vw - 1120px) / 2));
+    position: sticky;
+    top: 0;
+    z-index: 10;
     min-height: 76px;
     border-bottom: 1px solid var(--line);
+    background: rgba(23, 23, 21, 0.65);
 }
 
 .brand {
@@ -443,6 +450,10 @@ main {
         background-attachment: scroll;
     }
 
+    .site-header {
+        padding-inline: 20px;
+    }
+
     .hero {
         min-height: unset;
         grid-template-columns: 1fr;
@@ -483,7 +494,7 @@ main {
         flex-direction: column;
         justify-content: center;
         gap: 8px;
-        padding: 12px 0;
+        padding: 12px 14px;
     }
 
     .brand {
