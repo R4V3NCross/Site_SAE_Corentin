@@ -89,6 +89,11 @@
                     <span>BUT2 SAE</span>
                     <span class="project-index-arrow" aria-hidden="true">→</span>
                 </button>
+                <button class="project-index-card" type="button" data-dialog-target="dialog-coffret-mesure">
+                    <h3>Coffret de mesure</h3>
+                    <span>Projet-Entreprise</span>
+                    <span class="project-index-arrow" aria-hidden="true">→</span>
+                </button>
             </div>
         </section>
 
@@ -96,7 +101,7 @@
             <div class="section-heading">
                 <div>
                     <p class="eyebrow">Mes réalisations</p>
-                    <h2 class="component-title">Concevoir</h2>
+                    <h2 class="component-title">Concevoir (niveau 2)</h2>
                 </div>
                 <p class="section-note">Imaginer et développer une solution</p>
             </div>
@@ -123,9 +128,78 @@
                     <span>Ajouter une image du projet</span>
                     <small>Illustration du projet</small>
                 </figure>
+                <div class="project-copy" style="margin-top: 20px;">
+                    <h3>Capteur température embarqué</h3>
+                    <div class="project-evidence">
+                        <p class="text-placeholder">J'ai choisi le thermomètre embarqué pour illustrer ma compétence
+                            Concevoir (Niveau 2), en montrant comment j'ai traduit un besoin de mesure de température en
+                            une solution matérielle et logicielle structurée. Le système repose sur un capteur TMP36 GZ
+                            (sortie analogique de 10 mV/°C) associé à une carte STM32 Nucleo F446RE, avec affichage de
+                            la partie entière sur deux afficheurs sept segments et transmission des données au PC par
+                            liaison série UART.</p>
+                        <p class="text-placeholder">Dans ma démarche de conception, j'ai organisé le fonctionnement à
+                            partir des contraintes demandées : acquisition cadencée toutes les 800 ms via un timer,
+                            conversion analogique-numérique, affichage des initiales du binôme pendant 2 secondes au
+                            démarrage, affichage par défaut en °C avec bascule en °F par bouton utilisateur, et envoi
+                            vers le PC. J'ai structuré la logique à l'aide d'un logigramme et développé le programme en
+                            C (avec STM32CubeIDE et l'API HAL).</p>
+                    </div>
+                </div>
+                <div class="project-image image-placeholder project-proof-images" role="group"
+                    aria-label="Images de preuve du projet Capteur température embarqué">
+                    <figure>
+                        <img src="Images/Logigramme_detection_p1_p0.png"
+                            alt="Logigramme du projet Capteur température embarqué">
+                        <figcaption>Logigramme détection P0 et P1</figcaption>
+                    </figure>
+                    <figure>
+                        <img src="Images/carte_embarquee_visu.png" alt="Carte du projet Capteur température embarqué">
+                        <figcaption>Carte embarquée</figcaption>
+                    </figure>
+                </div>
                 <div class="assessment-block">
                     <p class="assessment-description">Cette auto-évaluation présente mon niveau pour la compétence
                         Concevoir.</p>
+                    <div class="competency-text-zones" aria-label="Zones de texte de la compétence Concevoir">
+                        <div class="competency-text-zone-group">
+                            <h4 class="competency-text-zone-group-title">Composantes essentielles</h4>
+                            <div class="competency-text-zone-grid competency-essential-grid">
+                                <div class="competency-text-zone">
+                                    <h5>Composante essentielle 1</h5>
+                                    <h5>Acquis</h5>
+                                </div>
+                                <div class="competency-text-zone">
+                                    <h5>Composante essentielle 2</h5>
+                                    <h5>Acquis</h5>
+                                </div>
+                                <div class="competency-text-zone">
+                                    <h5>Composante essentielle 3</h5>
+                                    <h5>Acquis</h5>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="competency-text-zone-group">
+                            <h4 class="competency-text-zone-group-title">Apprentissages critiques</h4>
+                            <div class="competency-text-zone-grid competency-critical-grid">
+                                <div class="competency-text-zone">
+                                    <h5>Apprentissage critique 1</h5>
+                                    <h5>Acquis</h5>
+                                </div>
+                                <div class="competency-text-zone">
+                                    <h5>Apprentissage critique 2</h5>
+                                    <h5>Acquis</h5>
+                                </div>
+                                <div class="competency-text-zone">
+                                    <h5>Apprentissage critique 3</h5>
+                                    <h5>Acquis</h5>
+                                </div>
+                                <div class="competency-text-zone">
+                                    <h5>Apprentissage critique 4</h5>
+                                    <h5>Acquis</h5>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
                     <figure class="assessment-image">
                         <img src="Images/Auto_eval_concevoir_lv2.png"
                             alt="Auto-évaluation de la compétence Concevoir, niveau 2">
@@ -139,7 +213,7 @@
             <div class="section-heading">
                 <div>
                     <p class="eyebrow">Mes réalisations</p>
-                    <h2 class="component-title">Vérifier</h2>
+                    <h2 class="component-title">Vérifier (niveau 2)</h2>
                 </div>
                 <p class="section-note">Tester et contrôler le fonctionnement</p>
             </div>
@@ -168,6 +242,46 @@
                 <div class="assessment-block">
                     <p class="assessment-description">Cette auto-évaluation présente mon niveau pour la compétence
                         Vérifier.</p>
+                    <div class="competency-text-zones" aria-label="Zones de texte de la compétence Vérifier">
+                        <div class="competency-text-zone-group">
+                            <h4 class="competency-text-zone-group-title">Composantes essentielles</h4>
+                            <div class="competency-text-zone-grid competency-essential-grid">
+                                <div class="competency-text-zone">
+                                    <h5>Composante essentielle 1</h5>
+                                    <h5>Acquis</h5>
+                                </div>
+                                <div class="competency-text-zone">
+                                    <h5>Composante essentielle 2</h5>
+                                    <h5>Acquis</h5>
+                                </div>
+                                <div class="competency-text-zone">
+                                    <h5>Composante essentielle 3</h5>
+                                    <h5>Acquis</h5>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="competency-text-zone-group">
+                            <h4 class="competency-text-zone-group-title">Apprentissages critiques</h4>
+                            <div class="competency-text-zone-grid competency-critical-grid">
+                                <div class="competency-text-zone">
+                                    <h5>Apprentissage critique 1</h5>
+                                    <h5>Acquis</h5>
+                                </div>
+                                <div class="competency-text-zone">
+                                    <h5>Apprentissage critique 2</h5>
+                                    <h5>Acquis</h5>
+                                </div>
+                                <div class="competency-text-zone">
+                                    <h5>Apprentissage critique 3</h5>
+                                    <h5>Acquis</h5>
+                                </div>
+                                <div class="competency-text-zone">
+                                    <h5>Apprentissage critique 4</h5>
+                                    <h5>Acquis</h5>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
                     <figure class="assessment-image">
                         <img src="Images/Auto_eval_verifier_lv2.png"
                             alt="Auto-évaluation de la compétence Vérifier, niveau 2">
@@ -181,7 +295,7 @@
             <div class="section-heading">
                 <div>
                     <p class="eyebrow">Mes réalisations</p>
-                    <h2 class="component-title">Maintenir</h2>
+                    <h2 class="component-title">Maintenir (niveau 1)</h2>
                 </div>
                 <p class="section-note">Assurer le suivi et la maintenance</p>
             </div>
@@ -211,6 +325,46 @@
                 <div class="assessment-block">
                     <p class="assessment-description">Cette auto-évaluation présente mon niveau pour la compétence
                         Maintenir.</p>
+                    <div class="competency-text-zones" aria-label="Zones de texte de la compétence Maintenir">
+                        <div class="competency-text-zone-group">
+                            <h4 class="competency-text-zone-group-title">Composantes essentielles</h4>
+                            <div class="competency-text-zone-grid competency-essential-grid">
+                                <div class="competency-text-zone">
+                                    <h5>Composante essentielle 1</h5>
+                                    <h5>Acquis</h5>
+                                </div>
+                                <div class="competency-text-zone">
+                                    <h5>Composante essentielle 2</h5>
+                                    <h5>Acquis</h5>
+                                </div>
+                                <div class="competency-text-zone">
+                                    <h5>Composante essentielle 3</h5>
+                                    <h5>Acquis</h5>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="competency-text-zone-group">
+                            <h4 class="competency-text-zone-group-title">Apprentissages critiques</h4>
+                            <div class="competency-text-zone-grid competency-critical-grid">
+                                <div class="competency-text-zone">
+                                    <h5>Apprentissage critique 1</h5>
+                                    <h5>Acquis</h5>
+                                </div>
+                                <div class="competency-text-zone">
+                                    <h5>Apprentissage critique 2</h5>
+                                    <h5>Acquis</h5>
+                                </div>
+                                <div class="competency-text-zone">
+                                    <h5>Apprentissage critique 3</h5>
+                                    <h5>Acquis</h5>
+                                </div>
+                                <div class="competency-text-zone">
+                                    <h5>Apprentissage critique 4</h5>
+                                    <h5>Acquis</h5>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
                     <figure class="assessment-image">
                         <img src="Images/Auto_eval_maintenir_lv1.png"
                             alt="Auto-évaluation de la compétence Maintenir, niveau 1">
@@ -224,7 +378,7 @@
             <div class="section-heading">
                 <div>
                     <p class="eyebrow">Mes réalisations</p>
-                    <h2 class="component-title">Intégrer</h2>
+                    <h2 class="component-title">Intégrer (niveau 1)</h2>
                 </div>
                 <p class="section-note">Installer et intégrer une solution</p>
             </div>
@@ -277,17 +431,55 @@
                                 </a></li>
                         </ul>
                     </div>
-                    <h3>Capteur température embarqué</h3>
-                    <div class="project-evidence">
-                        <p class="text-placeholder">
-
-
-                        </p>
-                    </div>
                 </div>
                 <div class="assessment-block">
                     <p class="assessment-description">Cette auto-évaluation présente mon niveau pour la compétence
                         Intégrer.</p>
+                    <div class="competency-text-zones" aria-label="Zones de texte de la compétence Intégrer">
+                        <div class="competency-text-zone-group">
+                            <h4 class="competency-text-zone-group-title">Composantes essentielles</h4>
+                            <div class="competency-text-zone-grid competency-essential-grid">
+                                <div class="competency-text-zone">
+                                    <h5>Composante essentielle 1</h5>
+                                    <h5>A améliorer</h5>
+                                    <p>Les mises en services sont effectuées selon les procédures deja existantes.
+                                        Cependant une gestion de projet a déjà été effectuée tout en ayant la validation
+                                        du maitre d'apprentissage.</p>
+                                </div>
+                                <div class="competency-text-zone">
+                                    <h5>Composante essentielle 2</h5>
+                                    <h5>Acquis</h5>
+                                    <p>Pour un projet de coffret de mesure, j'ai appris les différentes techniques de
+                                        câblage et d'installation. Pour assurer la sécurité de l'utilisateur ainsi que
+                                        la sécurité des signaux de mesures.</p>
+                                </div>
+                                <div class="competency-text-zone">
+                                    <h5>Composante essentielle 3</h5>
+                                    <h5>A améliorer</h5>
+                                    <p>Toutes les fonctions programmées sont programmées selon les normes voulues par le
+                                        client, puis validées par lui même.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="competency-text-zone-group">
+                            <h4 class="competency-text-zone-group-title">Apprentissages critiques</h4>
+                            <div class="competency-text-zone-grid competency-critical-grid">
+                                <div class="competency-text-zone">
+                                    <h5>Apprentissage critique 1</h5>
+                                    <h5>Acquis</h5>
+                                    <p>Apprentissage de l'utilisation des différents logiciels en entreprise, TIA
+                                        portal, SEE Electrical</p>
+                                </div>
+                                <div class="competency-text-zone">
+                                    <h5>Apprentissage critique 2</h5>
+                                    <h5>Acquis</h5>
+                                    <p>Lors de la SAÉ du magasin vertical, j'ai réalisé les mises en service en suivant
+                                        une procédure : mise sous tension, contrôle des voyants, puis mise en service
+                                        avant les essais.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
                     <figure class="assessment-image">
                         <img src="Images/Auto_eval_integrer_lv1.png"
                             alt="Auto-évaluation de la compétence Intégrer, niveau 1">
@@ -527,6 +719,12 @@
                 <p>Le travail comprenait la configuration du convertisseur analogique-numérique, du timer et de la
                     liaison série, la programmation en C avec [STM32CubeIDE et l'API HAL / PlatformIO et l'interface
                     Arduino], puis la vérification de chaque composant et de l'ensemble.</p>
+                <p><u>Documents Annexes :</u></p>
+                <a class="project-dialog-report" href="fichiers/BUT1/SAE_Informatique_Enon_Razanajatovo_TP6-1.pdf"
+                    target="_blank" rel="noopener">
+                    Rapport de tests du capteur température embarqué (PDF)
+                </a></p>
+
             </div>
             <div class="project-dialog-image image-placeholder" role="img"
                 aria-label="Zone pour ajouter une image du capteur température embarqué">
@@ -606,6 +804,57 @@
                     jour l'inventaire : pour chaque nacelle, l'opérateur indique le numéro du panier présent et les
                     emplacements vides sont détectés automatiquement. La machine mémorise ainsi ce que contient chaque
                     nacelle et l'affiche à l'écran.</p>
+            </div>
+        </div>
+    </dialog>
+    <dialog class="project-dialog" id="dialog-coffret-mesure" aria-labelledby="dialog-coffret-mesure-title">
+        <div class="project-dialog-header">
+            <h2 id="dialog-coffret-mesure-title">Coffret de mesure</h2>
+            <form method="dialog">
+                <button class="project-dialog-close" type="submit">Fermer</button>
+            </form>
+        </div>
+        <div class="project-dialog-content">
+            <div class="project-dialog-text" aria-label="Zone de texte du projet Coffret de mesure">
+                <h3>Conception et programmation d'un coffret de mesures</h3>
+                <p>Le projet porte sur un coffret de mesures qui récupère les informations de capteurs de débit, de
+                    température et de pression situés dans un autre coffret, et qui permet de piloter quatre
+                    électrovannes.</p>
+                <p>Le matériel est le suivant :</p>
+                <ul>
+                    <li>Automate : Siemens SIMATIC S7-1200 G2, CPU 1212C DC/DC/Relais (8 entrées et 6 sorties TOR)</li>
+                    <li>Extension : carte de 8 entrées analogiques</li>
+                    <li>Interface : écran Siemens TP700 Comfort en façade</li>
+                    <li>Commande : 4 boutons-poussoirs pilotant 4 électrovannes en mode télérupteur</li>
+                    <li>Liaison : liaisons CEM avec le coffret des capteurs</li>
+                    <li>Enregistrement : fichier CSV sur une clé USB branchée à l'IHM</li>
+                </ul>
+                <p>La programmation a été réalisée sous TIA Portal, avec également l'utilisation de See Electrical. Les
+                    mesures sont affichées sur l'écran et peuvent être enregistrées pour être exploitées ensuite.</p>
+                <p><strong>Mon rôle :</strong> j'ai établi la liste du matériel en fonction des besoins et du budget,
+                    puis commandé
+                    l'ensemble des composants. J'ai également réalisé la programmation, en réutilisant et en adaptant
+                    des fichiers issus d'autres projets.</p>
+            </div>
+            <div class="project-dialog-image image-placeholder" role="img"
+                aria-label="Zone pour ajouter une image du coffret de mesure">
+                <figure>
+                    <img src="Images/coffret_mesure_facade.jpeg" alt="Coffret de mesure">
+                    <figcaption>Coffret de mesure</figcaption>
+                </figure>
+                <figure>
+                    <img src="Images/coffret_mesure_interieur.jpeg" alt="Visualisation du coffret de mesure">
+                    <figcaption>Visualisation du coffret de mesure</figcaption>
+                </figure>
+            </div>
+            <div class="project-dialog-text project-dialog-text-additional">
+                <h3>Informations complémentaires</h3>
+                <p>Ce coffret permet de surveiller une installation : il récupère le débit, la température et la
+                    pression, puis les affiche sur un écran tactile. Quatre boutons servent à commander des vannes
+                    électriques : un appui les active, un second les désactive. Les mesures peuvent aussi être
+                    enregistrées sur une clé USB, dans un fichier lisible avec un tableur.</p>
+                <p>Pour ce projet, j'ai choisi le matériel en tenant compte du budget, je l'ai commandé et j'ai
+                    programmé le système.</p>
             </div>
         </div>
     </dialog>
