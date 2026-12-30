@@ -66,22 +66,27 @@
             <div class="project-index-grid">
                 <button class="project-index-card" type="button" data-dialog-target="dialog-carte-multimetre">
                     <h3>Carte Multimètre</h3>
-                    <span>BUT1</span>
+                    <span>BUT1 SAE</span>
                     <span class="project-index-arrow" aria-hidden="true">→</span>
                 </button>
                 <button class="project-index-card" type="button" data-dialog-target="dialog-capteur-temperature">
                     <h3>Capteur de température</h3>
-                    <span>BUT1</span>
+                    <span>BUT1 SAE</span>
                     <span class="project-index-arrow" aria-hidden="true">→</span>
                 </button>
                 <button class="project-index-card" type="button" data-dialog-target="dialog-capteur-luminosite">
                     <h3>Capteur de luminosité</h3>
-                    <span>BUT1</span>
+                    <span>BUT1 SAE</span>
+                    <span class="project-index-arrow" aria-hidden="true">→</span>
+                </button>
+                <button class="project-index-card" type="button" data-dialog-target="dialog-capteur-embarque">
+                    <h3>Capteur température embarqué</h3>
+                    <span>BUT1 SAE</span>
                     <span class="project-index-arrow" aria-hidden="true">→</span>
                 </button>
                 <button class="project-index-card" type="button" data-dialog-target="dialog-magasin-vertical">
                     <h3>Magasin Vertical</h3>
-                    <span>BUT2</span>
+                    <span>BUT2 SAE</span>
                     <span class="project-index-arrow" aria-hidden="true">→</span>
                 </button>
             </div>
@@ -319,6 +324,18 @@
                     <figcaption>Fast Multimètre avec contraintes</figcaption>
                 </figure>
             </div>
+            <div class="project-dialog-text project-dialog-text-additional">
+                <h3>Explications du projet</h3>
+                <p>Nous avons fabriqué une petite carte électronique qui transforme une station de mesure en outil
+                    d'expérimentation pour les étudiants. On y branche un circuit, puis on choisit et on lance la mesure
+                    depuis un ordinateur.
+
+                    La carte permet d'alimenter le circuit, de mesurer une tension ou une résistance (la capacité d'un
+                    composant à freiner le courant) et de tracer une courbe montrant comment un composant se comporte.
+                    Elle peut aussi envoyer un signal « allumé / éteint », visible grâce à une petite lumière.
+
+                    Le défi : réunir tout cela sur une carte de 5 × 8 cm au maximum, simple à utiliser.</p>
+            </div>
         </div>
     </dialog>
     <dialog class="project-dialog" id="dialog-capteur-temperature" aria-labelledby="dialog-capteur-temperature-title">
@@ -363,6 +380,10 @@
                     <figcaption>Carte du capteur de température</figcaption>
                 </figure>
             </div>
+            <div class="project-dialog-text project-dialog-text-additional">
+                <h3>Informations complémentaires</h3>
+                <p>Ajoutez ici un paragraphe pour compléter la présentation du projet.</p>
+            </div>
             <div class="project-dialog-extra-image image-placeholder" role="img"
                 aria-label="Zone pour ajouter une image complémentaire du capteur de température">
                 <figure>
@@ -370,6 +391,7 @@
                     <figcaption>Schéma complet capteur température</figcaption>
                 </figure>
             </div>
+
         </div>
     </dialog>
     <dialog class="project-dialog" id="dialog-capteur-luminosite" aria-labelledby="dialog-capteur-luminosite-title">
@@ -427,6 +449,34 @@
                     <figcaption>Schéma complet capteur luminosité</figcaption>
                 </figure>
             </div>
+            <div class="project-dialog-text project-dialog-text-additional">
+                <h3>Informations complémentaires</h3>
+                <p>Ajoutez ici un paragraphe pour compléter la présentation du projet.</p>
+            </div>
+        </div>
+    </dialog>
+    <dialog class="project-dialog" id="dialog-capteur-embarque" aria-labelledby="dialog-capteur-embarque-title">
+        <div class="project-dialog-header">
+            <h2 id="dialog-capteur-embarque-title">Capteur température embarqué</h2>
+            <form method="dialog">
+                <button class="project-dialog-close" type="submit">Fermer</button>
+            </form>
+        </div>
+        <div class="project-dialog-content">
+            <div class="project-dialog-text"
+                aria-label="Zone de texte du projet Capteur température embarqué">
+                <h3>Présentation du projet</h3>
+                <p>Ajoutez ici une présentation du capteur température embarqué.</p>
+            </div>
+            <div class="project-dialog-image image-placeholder" role="img"
+                aria-label="Zone pour ajouter une image du capteur température embarqué">
+                <span class="placeholder-icon" aria-hidden="true">＋</span>
+                <span>Ajouter une image du projet</span>
+            </div>
+            <div class="project-dialog-text project-dialog-text-additional">
+                <h3>Informations complémentaires</h3>
+                <p>Ajoutez ici un paragraphe pour compléter la présentation du projet.</p>
+            </div>
         </div>
     </dialog>
     <dialog class="project-dialog" id="dialog-magasin-vertical" aria-labelledby="dialog-magasin-vertical-title">
@@ -475,6 +525,10 @@
                     <img src="Images/magasin_vertical.png" alt="Magasin vertical et armoire électrique">
                     <figcaption>Magasin vertical et armoire électrique</figcaption>
                 </figure>
+            </div>
+            <div class="project-dialog-text project-dialog-text-additional">
+                <h3>Informations complémentaires</h3>
+                <p>Ajoutez ici un paragraphe pour compléter la présentation du projet.</p>
             </div>
         </div>
     </dialog>
