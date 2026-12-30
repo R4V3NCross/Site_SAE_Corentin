@@ -246,6 +246,7 @@ main {
 }
 
 .project-index-card {
+    position: relative;
     min-height: 120px;
     padding: 18px;
     display: flex;
@@ -269,12 +270,28 @@ main {
 
 .project-index-card h3 {
     margin: 0;
+    padding-right: 28px;
     color: var(--text);
     font-size: 18px;
     line-height: 1.3;
 }
 
-.project-index-card span {
+.project-index-card .project-index-arrow {
+    position: absolute;
+    top: 16px;
+    right: 18px;
+    color: var(--accent);
+    font-size: 20px;
+    line-height: 1;
+    transition: transform 0.2s ease;
+}
+
+.project-index-card:hover .project-index-arrow,
+.project-index-card:focus-visible .project-index-arrow {
+    transform: translateX(3px);
+}
+
+.project-index-card>span:not(.project-index-arrow) {
     margin-top: 14px;
     color: var(--accent);
     font-size: 12px;
@@ -405,9 +422,9 @@ main {
 .project-dialog-report {
     grid-column: 1 / -1;
     color: var(--accent);
-    font-weight: 700;
+    font-weight: 200;
     text-decoration: underline;
-    text-underline-offset: 3px;
+    text-underline-offset: 2px;
 }
 
 #project-dialog-image-preview[hidden] {
